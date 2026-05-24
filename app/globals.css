@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
+/*
+ * globals.css — Bright Cleaning Service
+ *
+ * Minimal global styles. Component-level styling is handled via Tailwind
+ * utility classes and inline styles. Keep this file lean.
+ */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand palette — reference these in components for consistency */
+  --color-brand-green: #1B4332;
+  --color-brand-gold: #D4A843;
+  --color-brand-dark: #0d2b1f;
+  --color-brand-cream: #f9f6f0;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Smooth scroll for anchor links (nav, CTAs) */
+html {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Remove default body margin added by some browsers */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
 }
